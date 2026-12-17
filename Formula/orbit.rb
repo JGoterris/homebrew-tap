@@ -5,21 +5,21 @@
 class Orbit < Formula
   desc "Terminal UI to launch, control and monitor local services"
   homepage "https://github.com/JGoterris/orbit"
-  version "1.8.0"
+  version "1.9.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/JGoterris/orbit/releases/download/v1.8.0/orbit_1.8.0_darwin_amd64.tar.gz"
-      sha256 "443171c00d882ae4b8f810b92f60b214a623b08567570b629b5a5785848c4069"
+      url "https://github.com/JGoterris/orbit/releases/download/v1.9.0/orbit_1.9.0_darwin_amd64.tar.gz"
+      sha256 "df14a867ff117ffe9f61560bf4334fdd9b7acfd2b38fa87a6174635dfe6ec12a"
 
       define_method(:install) do
         bin.install "orbit"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/JGoterris/orbit/releases/download/v1.8.0/orbit_1.8.0_darwin_arm64.tar.gz"
-      sha256 "fbbc9752e135208dd6c4b9b812b7b35787df8d8eabe06fb60ff48b5cf143f9b4"
+      url "https://github.com/JGoterris/orbit/releases/download/v1.9.0/orbit_1.9.0_darwin_arm64.tar.gz"
+      sha256 "616dc6ff4f02e078d343a942fb4f66729485b375707f921fc1cf44f489b7a4ba"
 
       define_method(:install) do
         bin.install "orbit"
@@ -29,15 +29,15 @@ class Orbit < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/JGoterris/orbit/releases/download/v1.8.0/orbit_1.8.0_linux_amd64.tar.gz"
-      sha256 "8187500e3a58e89e79223520f0e8d2cd4971abe37ba62033d1292d12b456287d"
+      url "https://github.com/JGoterris/orbit/releases/download/v1.9.0/orbit_1.9.0_linux_amd64.tar.gz"
+      sha256 "fc6512c017945a4d4fb71ed9edc5da0e310b936dfc8d2cb0b1aa76e854388a3d"
       define_method(:install) do
         bin.install "orbit"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/JGoterris/orbit/releases/download/v1.8.0/orbit_1.8.0_linux_arm64.tar.gz"
-      sha256 "4e4621e857946cc9fcffcc9974460a9f085dd9be56a663d86dbc1bae7814188d"
+      url "https://github.com/JGoterris/orbit/releases/download/v1.9.0/orbit_1.9.0_linux_arm64.tar.gz"
+      sha256 "d23b895fc35a30d2e620398fdc705c10641567eb25c675b2067b636e4cb7e82b"
       define_method(:install) do
         bin.install "orbit"
       end
